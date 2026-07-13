@@ -1,0 +1,19 @@
+{
+  "name": "ilyvora-flight-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure backend proxy that connects Ilyvora Travels' website to the Sky Scrapper flight API on RapidAPI.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
